@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Catálogo | Papelería Crisdar</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <h1 class="logo"><a href="index.html">Papelería Crisdar</a></h1>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-link">Inicio</a>
+      <a href="catalogo.html" class="btn-primary">Catálogo</a>
+    </nav>
+  </div>
+</header>
+
+<section class="filtros container">
+  <input id="buscar" type="text" placeholder="Buscar producto..." />
+  <select id="categoria">
+    <option value="todos">Todas las categorías</option>
+    <option value="escolar">Escolar</option>
+    <option value="oficina">Oficina</option>
+    <option value="tintas">Tintas</option>
+    <option value="cumpleaños">Cumpleaños</option>
+  </select>
+  <select id="orden">
+    <option value="menor">Precio menor</option>
+    <option value="mayor">Precio mayor</option>
+  </select>
+</section>
+
+<section id="productos" class="productos-grid container"></section>
+
+<a class="whatsapp-float" href="https://wa.me/50497724850" target="_blank">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- TARJETA DE CONSULTA -->
+<section class="container">
+  <div class="consulta-card">
+    <div class="consulta-contenido">
+      <div class="consulta-icono">
+        <i class="fab fa-whatsapp"></i>
+      </div>
+      <div class="consulta-texto">
+        <h3>¿No encuentras lo que buscas?</h3>
+        <p>Tenemos muchos más productos disponibles. Pregúntanos sin compromiso y te ayudaremos a conseguirlo.</p>
+      </div>
+      <a href="https://wa.me/50497724850" target="_blank" class="consulta-boton">
+        <i class="fab fa-whatsapp"></i> Consultar ahora
+      </a>
+    </div>
+  </div>
+</section>
+
+<script src="js/data.js"></script>
+<script src="js/catalogo.js"></script>
+
+</body>
+</html>
